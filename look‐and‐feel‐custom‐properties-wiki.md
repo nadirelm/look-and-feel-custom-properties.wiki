@@ -1,0 +1,7 @@
+## Bouwen
+Ik ben begonnen met research doen naar custom properties. Van https://css-tricks.com/a-complete-guide-to-custom-properties/ heb ik al mijn informatie vandaan over custom properties. ik ben begonnen met een kleur variable aan te maken in :root. Zo hoef ik maar 1 keer de kleur aan te passen in de css en veranderd de kleur bij meerdere classes.
+
+![Voorbeeld](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.20.11.png?raw=true)
+
+Ik kan op deze manier bijvoorbeeld ook een dark/light mode inbouwen.
+
