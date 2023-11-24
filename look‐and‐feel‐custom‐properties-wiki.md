@@ -3,5 +3,7 @@ Ik ben begonnen met research doen naar custom properties. Van https://css-tricks
 
 ![Voorbeeld](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.29.38.png?raw=true)
 
-Ik kan op deze manier bijvoorbeeld ook een dark/light mode inbouwen.
+Ik kan op deze manier bijvoorbeeld ook een dark/light mode inbouwen die zich aanpast aan de browser instellingen.
+
+![voorbeeld darkmode](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.31.09.png?raw=true)
 
