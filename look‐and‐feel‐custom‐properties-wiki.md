@@ -17,4 +17,13 @@ Lightmode:
 ![Lightmode](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.59.05.png?raw=true)
 ## Analyse
 
+`@media (prefers-color-scheme: dark) {
+    :root {
+        /*colors*/
+        --backgroundMain: #000000;
+        --background: #292929;
+        --color: #FFFFFF;
+    }
+}`
+
 Ik heb geleerd hoe ik een property maak in css en kan gebruiken om bijvoorbeeld een dark theme in te stellen voor de site.
