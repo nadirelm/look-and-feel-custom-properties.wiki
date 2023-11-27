@@ -12,11 +12,6 @@ Ik kan op deze manier bijvoorbeeld ook een dark/light mode inbouwen die zich aan
 
 Darkmode:
 ![dark](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.58.44.png?raw=true)
-
-Lightmode:
-![Lightmode](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.59.05.png?raw=true)
-## Analyse
-
 `@media (prefers-color-scheme: dark) {
     :root {
         /*colors*/
@@ -25,5 +20,18 @@ Lightmode:
         --color: #FFFFFF;
     }
 }`
+
+Lightmode:
+![Lightmode](https://github.com/nadirelm/look-and-feel-custom-properties/blob/main/Screenshot%202023-11-24%20at%2011.59.05.png?raw=true)
+`@media (prefers-color-scheme: light) {
+    :root {
+        /*colors*/
+        --backgroundMain: #FFFFFF;
+        --background: #FFFFFF;
+        --color: #292929;
+    }
+}`
+
+## Analyse
 
 Ik heb geleerd hoe ik een property maak in css en kan gebruiken om bijvoorbeeld een dark theme in te stellen voor de site.
